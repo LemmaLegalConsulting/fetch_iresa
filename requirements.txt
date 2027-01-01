@@ -1,7 +1,7 @@
 fastapi
 uvicorn
 pydantic
-openai>=3.74.1
+openai>=3.76.1
 pyyaml
 httpx
 tenacity>=9.2.1
